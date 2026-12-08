@@ -1,0 +1,162 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4faf6;
+    color: #263b32;
+}
+
+.barra {
+    background: #fff;
+    padding: 20px max(5%, calc((100% - 1000px)/2));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 12px #0001;
+}
+
+.barra a {
+    color: #27865b;
+    text-decoration: none;
+}
+
+.marca {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.contenedor {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.contenedor h1 {
+    font-size: 32px;
+}
+
+.panel {
+    background: white;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 5px 25px #0001;
+}
+
+.linea {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e2eae5;
+    padding: 18px 0;
+    flex-wrap: wrap;
+}
+
+.linea small {
+    display: block;
+    color: #68766e;
+    margin-top: 6px;
+}
+
+.controles {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.controles input {
+    width: 70px;
+    padding: 9px;
+    border: 1px solid #cbdcd1;
+    border-radius: 8px;
+}
+
+.controles button,
+.enlace {
+    background: #fff;
+    color: #27865b;
+    border: 1px solid #27865b;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.total {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: right;
+    margin: 25px 0 10px;
+}
+
+.nota {
+    color: #68766e;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.boton {
+    display: inline-block;
+    background: #27865b;
+    color: white !important;
+    text-decoration: none;
+    padding: 14px 24px;
+    border: 0;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+.boton:hover {
+    background: #176344;
+}
+
+label {
+    display: block;
+    margin: 18px 0;
+    font-weight: 700;
+}
+
+label input,
+label textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbdcd1;
+    border-radius: 9px;
+    margin-top: 8px;
+    font: inherit;
+}
+
+label textarea {
+    min-height: 95px;
+}
+
+.error {
+    color: #a11;
+    background: #fee;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+@media(max-width: 600px) {
+
+    .linea {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .total {
+        text-align: left;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+}
